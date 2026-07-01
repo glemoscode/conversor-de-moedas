@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <!-- aqui busquei a fonte certa para o projeto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- conectei ao CSS para estilizar o projeto -->
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convert Money</title>
+
+</head>
+
+<body> <!-- Logo principal mapa -->
+    <img class="logo" src="/assets/logo.gif" alt="logo-devclub">
+
+    <main> <!-- caixa 01 -->
+        <label>
+
+            Converter <b>de</b>:
+
+            <!-- seleção de moedas -->
+            <select class="currency-select-from">
+                <option value="brl">R$ Real Brasileiro</option>
+                <option value="usd">US$ Dólar americano</option>
+                <option value="eur">€ Euro</option>
+                <option value="btc">Bitcon</option>
+
+            </select>
+
+
+        </label>
+
+
+        <label>
+            Converter <b>para</b>:
+
+            <!-- seleção de moedas -->
+            <select class="currency-select">
+                <option value="dolar">US$ Dólar americano</option>
+                <option value="euro">€ Euro</option>
+                <option value="bitcoin">Bitcoin</option>
+                <option value="brl">R$ Real Brasileiro</option>
+            </select>
+        </label>
+        <label>
+            <!-- aqui local do input inserção de valores -->
+            <!-- acrecentei Typenumber, a classe input-carry para captuar os valores e criar as funções no JavaScript -->
+            Valor
+            <input type="number" class="input-currency" placeholder="Digite o valor">
+
+            <!-- no botão adicionei uma classe para pegar a captura de clicks, e é importante vamos utilizar bem essa classe-->
+            <button class="convert-button">Converter</button>
+        </label>
+
+        <section>
+            <!-- essa é a primeira caixa de converção de moedas  -->
+            <!-- começãmos pela do brasil adiconei a imagem "logo", paragrafo com o nome da moeda, paragrafo para o simbolo da moeda -->
+            <!-- para que fosse possível fazer uma troca de moedas foi nescessário colocar classe em tudo observe as classes tudo irá ser 
+               ultilizado no Java Script-->
+            <div class="currency-box">
+                <img id="currency-img-from" src="/assets/real.png" alt="moeda origem">
+                <p class="currency" id="currency-name-from">Real Brasileiro</p>
+                <p class="currency-value-to-convert">R$ 0,00</p>
+            </div>
+            <!-- aqui a imagem da seta dividindo os estados da moeda com uma boa estilização tudo mudou-->
+            <img class="arrow-img" src="/assets/arow.png" alt="arow">
+
+            <!-- essa é a segunda caixa de converção de moedas  -->
+            <!-- coloquei o mesmo nome da primeira classe nessa div -->
+            <!-- essa é a moeda dos EUA aqui também é nescessário classes e id -->
+            <div class="currency-box">
+                <img class="currency-img" src="/assets/dolar.png" alt="USA">
+                <p class="currency" id="currency-name">Dólar americano</p>
+                <p class="currency-value">US$ 0,00</p>
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+<!-- conectei ao JavaScript segundo o professor é melhor conectar no final do projeto não faz tanta diferença -->
+<script src="./script.js"></script>
+
+</html>
